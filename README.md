@@ -11,7 +11,7 @@
   <a href="mailto:fall2026.mkaif@gmail.com"><img src="assets/link-email.svg" alt="Email me" width="136" height="38"></a>
 </p>
 
-I'm studying **Security and Resilience at Imperial College London**, with experience developing Python applications, deploying cloud infrastructure and creating cybersecurity exercises. I'm seeking graduate roles in **software engineering and cybersecurity**, including offensive security, red teaming and security engineering.
+I'm studying **Security and Resilience at Imperial College London**. At CyberArts, I built Python tools for platform operations, reviewed code for security and created CTF challenges. I also deployed cloud infrastructure for HackTheFlag.
 
 **200+ CTF challenges created at CyberArts** · **POCTF participant** · **B.Tech CSE, 9.04/10**
 
